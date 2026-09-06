@@ -1,0 +1,200 @@
+2026-09-02 08:17:15 [DEBUG] User admin changed password
+2026-09-02 08:18:52 [INFO] User svc_backup changed password
+2026-09-02 08:19:02 [INFO] Connection timeout from 10.0.0.210
+2026-09-02 08:27:34 [INFO] User test changed password
+2026-09-02 08:29:08 [WARN] Configuration reloaded
+2026-09-02 08:32:27 [ERROR] Firewall blocked connection from 10.0.0.69 port 80
+2026-09-02 08:33:31 [INFO] Firewall blocked connection from 10.0.0.241 port 21
+2026-09-02 08:33:57 [INFO] High CPU usage detected: 75%
+2026-09-02 08:35:06 [DEBUG] Configuration reloaded
+2026-09-02 08:35:57 [INFO] Disk usage at 45% on /var
+2026-09-02 08:38:18 [WARN] Failed login attempt from 10.0.0.149 for user svc_backup
+2026-09-02 08:38:50 [INFO] Configuration reloaded
+2026-09-02 08:39:48 [DEBUG] Connection timeout from 10.0.0.186
+2026-09-02 08:40:06 [WARN] Disk usage at 10% on /var
+2026-09-02 08:44:29 [INFO] Configuration reloaded
+2026-09-02 08:45:46 [DEBUG] Configuration reloaded
+2026-09-02 08:46:14 [INFO] High CPU usage detected: 61%
+2026-09-02 08:46:16 [INFO] Service restarted successfully
+2026-09-02 08:47:15 [INFO] Connection timeout from 10.0.0.135
+2026-09-02 08:48:12 [INFO] Unauthorized attempt from 10.0.0.198 port 8080 by user root
+2026-09-02 08:50:08 [INFO] Successful login from 10.0.0.32 for user operator
+2026-09-02 08:55:14 [INFO] User svc_backup changed password
+2026-09-02 08:57:05 [INFO] Disk usage at 22% on /var
+2026-09-02 08:59:01 [ERROR] Unauthorized attempt from 10.0.0.144 port 80 by user svc_backup
+2026-09-02 09:00:48 [WARN] Unauthorized attempt from 10.0.0.232 port 443 by user test
+2026-09-02 09:06:03 [ERROR] High CPU usage detected: 70%
+2026-09-02 09:06:22 [INFO] Firewall blocked connection from 10.0.0.174 port 21
+2026-09-02 09:12:52 [WARN] User guest changed password
+2026-09-02 09:13:03 [WARN] Disk usage at 86% on /var
+2026-09-02 09:17:40 [WARN] Configuration reloaded
+2026-09-02 09:21:38 [WARN] Configuration reloaded
+2026-09-02 09:22:05 [WARN] Unauthorized attempt from 10.0.0.61 port 80 by user root
+2026-09-02 09:24:18 [ERROR] Successful login from 10.0.0.166 for user test
+2026-09-02 09:25:17 [WARN] Failed login attempt from 10.0.0.189 for user admin
+2026-09-02 09:26:26 [ERROR] Unauthorized attempt from 10.0.0.197 port 443 by user admin
+2026-09-02 09:27:35 [INFO] Unauthorized attempt from 10.0.0.185 port 22 by user svc_backup
+2026-09-02 09:28:32 [WARN] Firewall blocked connection from 10.0.0.34 port 21
+2026-09-02 09:29:36 [INFO] Service restarted successfully
+2026-09-02 09:33:23 [INFO] Connection timeout from 10.0.0.63
+2026-09-02 09:34:20 [WARN] Firewall blocked connection from 10.0.0.15 port 8080
+2026-09-02 09:34:29 [WARN] Disk usage at 58% on /var
+2026-09-02 09:34:32 [INFO] Service restarted successfully
+2026-09-02 09:35:43 [INFO] High CPU usage detected: 29%
+2026-09-02 09:37:26 [DEBUG] Configuration reloaded
+2026-09-02 09:40:18 [ERROR] Failed login attempt from 10.0.0.243 for user admin
+2026-09-02 09:40:45 [WARN] High CPU usage detected: 18%
+2026-09-02 09:45:14 [ERROR] Disk usage at 84% on /var
+2026-09-02 09:45:38 [INFO] Firewall blocked connection from 10.0.0.68 port 22
+2026-09-02 09:46:55 [WARN] User jdoe changed password
+2026-09-02 09:49:42 [INFO] Successful login from 10.0.0.137 for user svc_backup
+2026-09-02 09:51:08 [ERROR] Firewall blocked connection from 10.0.0.123 port 3306
+2026-09-02 09:57:20 [DEBUG] Configuration reloaded
+2026-09-02 10:01:43 [INFO] Service restarted successfully
+2026-09-02 10:02:55 [DEBUG] High CPU usage detected: 83%
+2026-09-02 10:03:08 [INFO] Service restarted successfully
+2026-09-02 10:03:45 [WARN] Unauthorized attempt from 10.0.0.169 port 443 by user jdoe
+2026-09-02 10:12:15 [WARN] Connection timeout from 10.0.0.246
+2026-09-02 10:12:33 [DEBUG] Service restarted successfully
+2026-09-02 10:12:53 [INFO] Disk usage at 27% on /var
+2026-09-02 10:13:18 [DEBUG] Connection timeout from 10.0.0.144
+2026-09-02 10:15:15 [DEBUG] Failed login attempt from 10.0.0.71 for user jdoe
+2026-09-02 10:16:49 [WARN] Disk usage at 71% on /var
+2026-09-02 10:19:34 [INFO] Configuration reloaded
+2026-09-02 10:20:46 [WARN] Service restarted successfully
+2026-09-02 10:22:17 [INFO] High CPU usage detected: 31%
+2026-09-02 10:23:30 [ERROR] Failed login attempt from 10.0.0.109 for user guest
+2026-09-02 10:24:50 [INFO] Unauthorized attempt from 10.0.0.42 port 3306 by user test
+2026-09-02 10:27:33 [INFO] Failed login attempt from 10.0.0.35 for user jdoe
+2026-09-02 10:30:52 [INFO] Service restarted successfully
+2026-09-02 10:31:57 [INFO] Service restarted successfully
+2026-09-02 10:33:55 [INFO] Failed login attempt from 10.0.0.83 for user root
+2026-09-02 10:34:51 [INFO] Connection timeout from 10.0.0.253
+2026-09-02 10:38:58 [ERROR] Disk usage at 79% on /var
+2026-09-02 10:42:47 [INFO] Firewall blocked connection from 10.0.0.151 port 443
+2026-09-02 10:43:31 [WARN] Configuration reloaded
+2026-09-02 10:46:39 [ERROR] Disk usage at 99% on /var
+2026-09-02 10:47:04 [ERROR] Successful login from 10.0.0.44 for user operator
+2026-09-02 10:53:02 [INFO] Firewall blocked connection from 10.0.0.72 port 443
+2026-09-02 10:54:20 [DEBUG] High CPU usage detected: 29%
+2026-09-02 10:54:39 [INFO] Configuration reloaded
+2026-09-02 10:56:58 [INFO] Connection timeout from 10.0.0.192
+2026-09-02 10:58:35 [INFO] Failed login attempt from 10.0.0.96 for user jdoe
+2026-09-02 10:59:36 [DEBUG] Connection timeout from 10.0.0.164
+2026-09-02 11:04:53 [ERROR] Failed login attempt from 10.0.0.5 for user test
+2026-09-02 11:05:15 [DEBUG] User operator changed password
+2026-09-02 11:11:07 [ERROR] Unauthorized attempt from 10.0.0.11 port 22 by user root
+2026-09-02 11:12:13 [ERROR] Disk usage at 40% on /var
+2026-09-02 11:12:49 [INFO] Configuration reloaded
+2026-09-02 11:17:19 [INFO] Firewall blocked connection from 10.0.0.215 port 22
+2026-09-02 11:18:54 [ERROR] Successful login from 10.0.0.67 for user test
+2026-09-02 11:21:42 [ERROR] Service restarted successfully
+2026-09-02 11:22:56 [ERROR] Firewall blocked connection from 10.0.0.83 port 3306
+2026-09-02 11:23:33 [DEBUG] Successful login from 10.0.0.38 for user operator
+2026-09-02 11:24:03 [ERROR] Failed login attempt from 10.0.0.59 for user guest
+2026-09-02 11:27:53 [INFO] Disk usage at 87% on /var
+2026-09-02 11:29:42 [INFO] Disk usage at 55% on /var
+2026-09-02 11:30:12 [DEBUG] Successful login from 10.0.0.237 for user jdoe
+2026-09-02 11:31:11 [WARN] Disk usage at 66% on /var
+2026-09-02 11:32:04 [INFO] High CPU usage detected: 50%
+2026-09-02 11:32:22 [INFO] Failed login attempt from 10.0.0.24 for user root
+2026-09-02 11:34:25 [INFO] User guest changed password
+2026-09-02 11:38:15 [INFO] Configuration reloaded
+2026-09-02 11:38:54 [INFO] Successful login from 10.0.0.211 for user jdoe
+2026-09-02 11:38:55 [ERROR] Firewall blocked connection from 10.0.0.71 port 22
+2026-09-02 11:40:40 [INFO] User guest changed password
+2026-09-02 11:42:57 [INFO] Disk usage at 33% on /var
+2026-09-02 11:43:37 [WARN] Disk usage at 11% on /var
+2026-09-02 11:44:02 [INFO] Disk usage at 34% on /var
+2026-09-02 11:44:33 [WARN] High CPU usage detected: 67%
+2026-09-02 11:45:59 [INFO] User guest changed password
+2026-09-02 11:46:46 [ERROR] User svc_backup changed password
+2026-09-02 11:47:45 [INFO] Disk usage at 71% on /var
+2026-09-02 11:51:26 [INFO] User root changed password
+2026-09-02 11:51:44 [INFO] Successful login from 10.0.0.168 for user svc_backup
+2026-09-02 11:51:56 [ERROR] Configuration reloaded
+2026-09-02 11:52:21 [INFO] Firewall blocked connection from 10.0.0.128 port 443
+2026-09-02 11:57:46 [INFO] High CPU usage detected: 45%
+2026-09-02 11:57:46 [INFO] Unauthorized attempt from 10.0.0.75 port 443 by user test
+2026-09-02 11:58:57 [INFO] Configuration reloaded
+2026-09-02 12:02:30 [ERROR] High CPU usage detected: 32%
+2026-09-02 12:03:09 [INFO] High CPU usage detected: 33%
+2026-09-02 12:03:16 [INFO] Unauthorized attempt from 10.0.0.217 port 8080 by user svc_backup
+2026-09-02 12:07:32 [ERROR] Service restarted successfully
+2026-09-02 12:07:35 [ERROR] Successful login from 10.0.0.157 for user svc_backup
+2026-09-02 12:08:31 [WARN] Firewall blocked connection from 10.0.0.104 port 80
+2026-09-02 12:11:12 [INFO] High CPU usage detected: 75%
+2026-09-02 12:11:57 [INFO] Failed login attempt from 10.0.0.145 for user admin
+2026-09-02 12:18:49 [INFO] Firewall blocked connection from 10.0.0.118 port 443
+2026-09-02 12:20:12 [WARN] User operator changed password
+2026-09-02 12:20:51 [WARN] Successful login from 10.0.0.233 for user guest
+2026-09-02 12:22:35 [WARN] Firewall blocked connection from 10.0.0.206 port 8080
+2026-09-02 12:22:36 [INFO] Unauthorized attempt from 10.0.0.13 port 21 by user guest
+2026-09-02 12:25:01 [INFO] Service restarted successfully
+2026-09-02 12:25:51 [ERROR] Successful login from 10.0.0.3 for user test
+2026-09-02 12:27:23 [INFO] Failed login attempt from 10.0.0.175 for user test
+2026-09-02 12:27:53 [INFO] Unauthorized attempt from 10.0.0.118 port 80 by user jdoe
+2026-09-02 12:28:03 [DEBUG] User svc_backup changed password
+2026-09-02 12:29:37 [WARN] Service restarted successfully
+2026-09-02 12:29:39 [ERROR] Failed login attempt from 10.0.0.245 for user jdoe
+2026-09-02 12:32:59 [ERROR] Unauthorized attempt from 10.0.0.128 port 8080 by user test
+2026-09-02 12:41:43 [INFO] Failed login attempt from 10.0.0.218 for user guest
+2026-09-02 12:45:05 [ERROR] Disk usage at 44% on /var
+2026-09-02 12:47:17 [DEBUG] Successful login from 10.0.0.182 for user svc_backup
+2026-09-02 12:48:29 [INFO] Disk usage at 97% on /var
+2026-09-02 12:49:51 [INFO] Unauthorized attempt from 10.0.0.184 port 21 by user test
+2026-09-02 12:52:03 [INFO] Successful login from 10.0.0.197 for user svc_backup
+2026-09-02 12:52:49 [INFO] Connection timeout from 10.0.0.99
+2026-09-02 12:55:18 [INFO] Connection timeout from 10.0.0.85
+2026-09-02 12:57:13 [ERROR] Disk usage at 91% on /var
+2026-09-02 12:59:14 [INFO] Service restarted successfully
+2026-09-02 13:00:12 [ERROR] Service restarted successfully
+2026-09-02 13:00:12 [INFO] High CPU usage detected: 18%
+2026-09-02 13:05:05 [INFO] Configuration reloaded
+2026-09-02 13:10:47 [DEBUG] Firewall blocked connection from 10.0.0.6 port 22
+2026-09-02 13:11:24 [INFO] Successful login from 10.0.0.17 for user guest
+2026-09-02 13:15:25 [DEBUG] Disk usage at 26% on /var
+2026-09-02 13:18:22 [DEBUG] High CPU usage detected: 24%
+2026-09-02 13:20:31 [INFO] Failed login attempt from 10.0.0.167 for user root
+2026-09-02 13:20:32 [INFO] Successful login from 10.0.0.229 for user jdoe
+2026-09-02 13:23:02 [WARN] User admin changed password
+2026-09-02 13:23:31 [DEBUG] High CPU usage detected: 37%
+2026-09-02 13:25:14 [DEBUG] High CPU usage detected: 44%
+2026-09-02 13:27:31 [WARN] Disk usage at 37% on /var
+2026-09-02 13:27:56 [ERROR] Unauthorized attempt from 10.0.0.134 port 80 by user guest
+2026-09-02 13:31:28 [ERROR] Unauthorized attempt from 10.0.0.125 port 3306 by user svc_backup
+2026-09-02 13:31:32 [INFO] Firewall blocked connection from 10.0.0.149 port 22
+2026-09-02 13:33:44 [ERROR] Firewall blocked connection from 10.0.0.90 port 3306
+2026-09-02 13:37:29 [WARN] Firewall blocked connection from 10.0.0.64 port 8080
+2026-09-02 13:39:16 [WARN] High CPU usage detected: 88%
+2026-09-02 13:40:16 [WARN] Service restarted successfully
+2026-09-02 13:40:26 [ERROR] Service restarted successfully
+2026-09-02 13:42:18 [INFO] Firewall blocked connection from 10.0.0.141 port 3306
+2026-09-02 13:43:29 [WARN] Service restarted successfully
+2026-09-02 13:43:47 [INFO] Disk usage at 20% on /var
+2026-09-02 13:44:31 [ERROR] Firewall blocked connection from 10.0.0.14 port 3306
+2026-09-02 13:45:01 [INFO] Disk usage at 70% on /var
+2026-09-02 13:49:22 [ERROR] Successful login from 10.0.0.31 for user operator
+2026-09-02 13:50:02 [INFO] Unauthorized attempt from 10.0.0.157 port 3306 by user admin
+2026-09-02 13:53:27 [WARN] Service restarted successfully
+2026-09-02 13:55:58 [DEBUG] Service restarted successfully
+2026-09-02 13:55:58 [INFO] Failed login attempt from 10.0.0.229 for user guest
+2026-09-02 13:56:56 [ERROR] Service restarted successfully
+2026-09-02 13:57:08 [WARN] Connection timeout from 10.0.0.117
+2026-09-02 13:58:26 [DEBUG] User root changed password
+2026-09-02 13:58:34 [DEBUG] User root changed password
+2026-09-02 13:58:50 [WARN] High CPU usage detected: 61%
+2026-09-02 13:58:58 [ERROR] Firewall blocked connection from 10.0.0.90 port 80
+2026-09-02 14:00:27 [INFO] Firewall blocked connection from 10.0.0.45 port 3306
+2026-09-02 14:01:52 [INFO] Connection timeout from 10.0.0.234
+2026-09-02 14:02:29 [INFO] Firewall blocked connection from 10.0.0.47 port 21
+2026-09-02 14:04:53 [WARN] Successful login from 10.0.0.47 for user admin
+2026-09-02 14:07:02 [INFO] Connection timeout from 10.0.0.99
+2026-09-02 14:08:21 [ERROR] Connection timeout from 10.0.0.118
+2026-09-02 14:08:59 [INFO] Failed login attempt from 10.0.0.79 for user jdoe
+2026-09-02 14:09:33 [INFO] Failed login attempt from 10.0.0.121 for user guest
+2026-09-02 14:09:36 [INFO] User jdoe changed password
+2026-09-02 14:09:49 [INFO] Configuration reloaded
+2026-09-02 14:11:36 [ERROR] User svc_backup changed password
+2026-09-02 14:13:32 [DEBUG] High CPU usage detected: 79%
+2026-09-02 14:14:36 [WARN] Service restarted successfully

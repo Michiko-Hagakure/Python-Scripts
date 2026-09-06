@@ -1,0 +1,8 @@
+ip_address,threat_count,threat_types
+203.0.113.55,10,SQL Injection
+10.0.0.88,7,Path Traversal
+103.45.67.89,6,SQL Injection
+198.51.100.23,9,Path Traversal
+91.202.33.14,5,SQL Injection
+185.220.101.7,3,SQL Injection
+45.33.32.156,5,SQL Injection

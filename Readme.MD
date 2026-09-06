@@ -16,7 +16,7 @@ This project is designed for:
 
 ## Technology Stack
 - Python
-- Bash/Shell scripting
+
 
 ## Status
 This is an active learning project. Installation, usage, dependencies, and contribution guidelines will be added as the project evolves.

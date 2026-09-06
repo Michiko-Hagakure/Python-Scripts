@@ -1,0 +1,20 @@
+192.168.1.10 - - [03/Sep/2026:10:00:01] "GET /index.php?id=1 HTTP/1.1" 200
+192.168.1.14 - - [03/Sep/2026:10:00:03] "GET /about.html HTTP/1.1" 200
+45.33.32.156 - - [03/Sep/2026:10:00:05] "GET /login.php?user=' OR '1'='1 HTTP/1.1" 401
+203.0.113.44 - - [03/Sep/2026:10:00:08] "GET /products.php?cat=shoes HTTP/1.1" 200
+10.0.0.88 - - [03/Sep/2026:10:00:12] "GET /download.php?file=../../../../etc/passwd HTTP/1.1" 403
+45.33.32.156 - - [03/Sep/2026:10:00:15] "GET /admin.php?cmd=UNION SELECT * FROM users HTTP/1.1" 200
+198.51.100.23 - - [03/Sep/2026:10:00:19] "GET /images/logo.png HTTP/1.1" 200
+45.33.32.156 - - [03/Sep/2026:10:00:22] "GET /search.php?q=<script>alert(1)</script> HTTP/1.1" 403
+192.168.1.10 - - [03/Sep/2026:10:00:26] "POST /contact.php HTTP/1.1" 200
+77.88.55.12 - - [03/Sep/2026:10:00:31] "GET /wp-login.php HTTP/1.1" 404
+10.0.0.88 - - [03/Sep/2026:10:00:35] "GET /download.php?file=../../../../windows/win.ini HTTP/1.1" 403
+203.0.113.44 - - [03/Sep/2026:10:00:40] "GET /cart.php?id=99 HTTP/1.1" 200
+45.33.32.156 - - [03/Sep/2026:10:00:44] "POST /login.php?user=admin'--&pass=x HTTP/1.1" 401
+198.51.100.23 - - [03/Sep/2026:10:00:49] "GET /favicon.ico HTTP/1.1" 200
+77.88.55.12 - - [03/Sep/2026:10:00:53] "GET /phpmyadmin/index.php HTTP/1.1" 404
+192.168.1.10 - - [03/Sep/2026:10:00:58] "GET /index.php?id=2 HTTP/1.1" 200
+45.33.32.156 - - [03/Sep/2026:10:01:02] "GET /admin.php?cmd=DROP TABLE users HTTP/1.1" 403
+10.0.0.88 - - [03/Sep/2026:10:01:07] "GET /download.php?file=../../../../etc/shadow HTTP/1.1" 403
+203.0.113.44 - - [03/Sep/2026:10:01:11] "GET /checkout.php HTTP/1.1" 200
+45.33.32.156 - - [03/Sep/2026:10:01:15] "GET /login.php?user=' UNION SELECT username,password FROM accounts-- HTTP/1.1" 401

@@ -1,0 +1,37 @@
+[
+    {
+        "ip_address": "203.0.113.55",
+        "threat_count": 10,
+        "status": "BLOCKED"
+    },
+    {
+        "ip_address": "10.0.0.88",
+        "threat_count": 7,
+        "status": "BLOCKED"
+    },
+    {
+        "ip_address": "103.45.67.89",
+        "threat_count": 6,
+        "status": "BLOCKED"
+    },
+    {
+        "ip_address": "198.51.100.23",
+        "threat_count": 9,
+        "status": "BLOCKED"
+    },
+    {
+        "ip_address": "91.202.33.14",
+        "threat_count": 5,
+        "status": "BLOCKED"
+    },
+    {
+        "ip_address": "185.220.101.7",
+        "threat_count": 3,
+        "status": "BLOCKED"
+    },
+    {
+        "ip_address": "45.33.32.156",
+        "threat_count": 5,
+        "status": "BLOCKED"
+    }
+]

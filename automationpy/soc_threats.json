@@ -1,0 +1,47 @@
+{
+    "generated_at": "2026-09-06 12:46:30",
+    "flagged_entities": {
+        "203.0.113.55": {
+            "threat_count": 10,
+            "types": [
+                "SQL Injection"
+            ]
+        },
+        "10.0.0.88": {
+            "threat_count": 7,
+            "types": [
+                "Path Traversal"
+            ]
+        },
+        "103.45.67.89": {
+            "threat_count": 6,
+            "types": [
+                "SQL Injection"
+            ]
+        },
+        "198.51.100.23": {
+            "threat_count": 9,
+            "types": [
+                "Path Traversal"
+            ]
+        },
+        "91.202.33.14": {
+            "threat_count": 5,
+            "types": [
+                "SQL Injection"
+            ]
+        },
+        "185.220.101.7": {
+            "threat_count": 3,
+            "types": [
+                "SQL Injection"
+            ]
+        },
+        "45.33.32.156": {
+            "threat_count": 5,
+            "types": [
+                "SQL Injection"
+            ]
+        }
+    }
+}
